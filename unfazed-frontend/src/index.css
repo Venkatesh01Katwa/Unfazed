@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+
+  /* Crisp, Bright Professional Surfaces */
+  --color-cream: #F8FAFC;
+  --color-warm-50: #F1F5F9;
+  --color-warm-100: #E2E8F0;
+  --color-warm-200: #CBD5E1;
+  --color-warm-300: #94A3B8;
+
+  /* Deep Slate Text Neutrals */
+  --color-charcoal: #0F172A;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #64748B;
+
+  /* Bright Emerald-Teal Accent */
+  --color-sage-50: #F0FDFA;
+  --color-sage-100: #CCFBF1;
+  --color-sage-200: #99F6E4;
+  --color-sage-500: #0D9488;
+  --color-sage-600: #0F766E;
+  --color-sage-700: #115E59;
+
+  /* Semantic Status Colors */
+  --color-status-success-bg: #ECFDF5;
+  --color-status-success-text: #047857;
+  --color-status-warning-bg: #FFFBEB;
+  --color-status-warning-text: #B45309;
+  --color-status-danger-bg: #FEF2F2;
+  --color-status-danger-text: #B91C1C;
+
+  /* Soft Shadows */
+  --shadow-card: 0 1px 3px 0 rgb(15 23 42 / 0.05), 0 1px 2px -1px rgb(15 23 42 / 0.04);
+  --shadow-soft: 0 10px 25px -5px rgb(15 23 42 / 0.08), 0 4px 10px -4px rgb(15 23 42 / 0.04);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+  }
+
+  h1, h2 {
+    font-family: var(--font-display);
+  }
+}
